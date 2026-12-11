@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title desc">
+<title id="title">One page tree. Two formats.</title>
+<desc id="desc">An HTTP request enters NGINX. Its njs handler builds a shared page tree. Browsers receive HTML by default; clients asking for text/markdown receive Markdown, readable by agents.</desc>
+<defs>
+ <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M-1 1 1-1M0 5 5 0M4 6 6 4" stroke="#26231d" stroke-width=".65"/></pattern>
+ <clipPath id="strip"><path d="M43 426h1034v37H43z"/></clipPath>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="m1 1 9 5-9 5 3-5Z" fill="#26231d"/></marker>
+</defs>
+<path fill="#f6f2e7" d="M0 0h1120v510H0z"/>
+<g fill="none" stroke="#26231d"><path stroke-width="2" d="M17 17h1086v476H17z"/><path stroke-width=".7" d="M23 23h1074v464H23zM43 174h1034M43 178h1034M43 464h1034"/></g>
+<g fill="#221f19" font-family="Georgia, 'Times New Roman', serif">
+ <text x="560" y="58" text-anchor="middle" font-size="17" font-weight="bold" letter-spacing="3">NGINX + njs  /  SERVER-SIDE RENDERING</text>
+ <text x="560" y="113" text-anchor="middle" font-size="54" font-weight="bold" letter-spacing="-1">One page tree. Two formats.</text>
+ <text x="560" y="149" text-anchor="middle" font-size="23" font-style="italic">Render on request, directly in NGINX. No separate app server.</text>
+ <g fill="none" stroke="#26231d">
+  <path stroke-width="1.25" d="M294 405V207h783v198"/>
+  <path stroke-width="1.5" d="M294 405h783M304 395V217h763v178"/>
+  <path stroke-width="1.15" d="M57 269h181v83H57zM324 262h296v96H324zM728 228h316v68H728zM728 319h316v71H728z"/>
+  <path d="M243 310h76M625 310h50l39-48h9M675 310l39 44h9" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M625 314h50M676 315l36 42M676 305l36-44" stroke-width=".6"/>
+  <circle cx="675" cy="310" r="4" fill="#26231d"/>
+ </g>
+ <path fill="url(#hatch)" d="M58 353h185v5H58zM325 359h300v5H325zM729 297h320v5H729zM729 391h320v4H729z"/>
+ <path fill="#f6f2e7" d="M317 199h160v17H317z"/>
+ <text x="326" y="212" font-size="14" font-weight="bold" letter-spacing="2">INSIDE NGINX</text>
+ <text x="73" y="302" font-size="21" font-weight="bold">HTTP request</text>
+ <text x="73" y="330" font-size="19">Browser or agent</text>
+ <text x="343" y="288" font-family="Consolas, monospace" font-size="16">njs · js_content</text>
+ <text x="343" y="322" font-size="27" font-weight="bold">Build the page tree</text>
+ <text x="343" y="346" font-size="18" font-style="italic">Define the page once.</text>
+ <text x="747" y="255" font-size="26" font-weight="bold">HTML</text>
+ <text x="747" y="282" font-size="19">Default response for browsers</text>
+ <text x="747" y="343" font-size="24" font-weight="bold">Markdown</text>
+ <text x="747" y="364" font-size="17">Readable content for agents</text>
+ <text x="747" y="383" font-family="Consolas, monospace" font-size="13">Accept: text/markdown</text>
+</g>
+<g clip-path="url(#strip)" fill="none" stroke="#302a20" stroke-width=".65" opacity=".65"><g transform="translate(43 418)"><path d="M0 4q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 9q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 14q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 19q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 24q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 29q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 34q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 39q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 44q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 49q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 54q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 59q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/><path d="M0 64q24 -5 48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0t48 0"/></g></g>
+<path d="M43 426h1034" stroke="#26231d" stroke-width="1"/>
+</svg>
